@@ -1,0 +1,4 @@
+duckdb==2.0.1
+pdfplumber==0.11.11
+pyodbc==5.5.0
+python-calamine==0.12.0

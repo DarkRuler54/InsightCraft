@@ -1,0 +1,2 @@
+-r requirements.txt
+pbix-mcp==0.9.154
