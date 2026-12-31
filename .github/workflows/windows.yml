@@ -44,7 +44,7 @@ jobs:
           PackageTests.test_reject_external_runtime
           PackageTests.test_signing_requires_explicit_identity_and_timestamp -v
       - name: Install optional PBIX adapter for tests
-        run: python -m pip install --only-binary=:all: -r bridge/requirements-export.txt
+        run: 'python -m pip install --only-binary=:all: -r bridge/requirements-export.txt'
       - name: Test PBIX adapter without external samples
         run: python -B bridge/test_import_pbix.py -v
       - name: Test embedded PBIX export and readback
